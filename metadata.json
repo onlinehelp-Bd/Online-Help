@@ -1,0 +1,6 @@
+{
+  "name": "SMS Sync",
+  "description": "SMS forwarding utility that automatically transfers incoming SMS messages to a Telegram Bot in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
